@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+
+    transition: opacity 0.25s ease,
+                transform 0.25s ease,
+                visibility 0.25s ease;
+}
+
+/* Akkor nyílik le, ha a teljes szülőelem fölé visszük az egeret */
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}</style>
+
+</head>
+<body>
+    
+
+    <li class="dropdown">
+    <a href="#">Flavours</a>
+
+    <ul class="dropdown-menu">
+        <li><a href="#peppermint">Peppermint</a></li>
+        <li><a href="#spearmint">Spearmint</a></li>
+        <li><a href="#strawberry">Strawberry</a></li>
+        <li><a href="#blueberry">Blueberry</a></li>
+    </ul>
+</li>
+
+</body>
+</html>
