@@ -1,7 +1,7 @@
 :root {
 
     --background: #F7F9FC;
-    --background-secondary: #EAF3FC;
+    --background-secondary: #bbcee0;
     --background-dark: #102D50;
 
     --primary: #0756A5;
@@ -10,6 +10,7 @@
     --text-primary: #172B46;
     --text-secondary: #64748B;
     --text-white: #FFFFFF;
+    --text-featured: #F28C28;;
 
     --border: #E2E8F0;
     --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -28,6 +29,21 @@
     --text-primary: #F1F5F9;
     --text-secondary: #CBD5E1;
     --text-white: #FFFFFF;
+    --text-featured: #FFAD55;
+
+}
+
+@font-face {
+
+    font-family: 'Poppins';
+    src: url('/Home/WEB/Orbit/font/poppins/Poppins-Black.ttf') format('truetype');
+
+}
+
+@font-face {
+
+    font-family: 'Inter';
+    src: url(/Home/WEB/Orbit/font/inter/Inter_18pt-ThinItalic.ttf);
 
 }
 
@@ -40,13 +56,14 @@
 * {
 
     margin: 0;
+    scroll-behavior: smooth;
 
 }
 
 body {
 
     background-color: var(--background);
-    font-family: cursive;
+    font-family: 'Inter';
     color: var(--text-primary);
 
     min-height: 100vh;
@@ -57,7 +74,7 @@ body {
 
 main {
 
-    flex: 1;
+    background-color: var(--background-secondary);
 
 }
 
@@ -72,12 +89,12 @@ main {
 .navbar, .menu {
 
     background-color: var(--background-dark);
-    padding: 10px;
+    padding: 15px;
     display: flex;
-    gap: 20px;
+    gap: 25px;
     justify-content: center;
     align-items: center;
-    font-size: 17px;
+    font-size: 20px;
 
 }
 
@@ -118,6 +135,7 @@ main {
     border-radius: 10px;
     box-sizing: content-box;
     box-shadow: 6px 6px 12px var(--background-dark);
+    z-index: 10;
 
 }
 
@@ -195,13 +213,94 @@ main {
 
 
 
+header {
+
+    min-height: 100vh;
+    scroll-snap-align: start;
+
+}
+
+.header {
+
+    display: flex;
+    flex-direction: column;
+    float: left;
+    background-color: var(--background);
+    color: var(--text-primary);
+    padding: 20px;
+    margin-left: 50px;
+    margin-top: 40px;
+    position: relative;
+    z-index: 2;
+
+}
+
+.header h1 {
+
+    font-family: 'Poppins';
+    font-size: 65px;
+
+}
+
+.header .label {
+
+    font-size: 30px;
+    margin-bottom: 20px;
+    cursor: text;
+
+}
+
+.featured {
+
+    text-transform: uppercase;
+    text-shadow: 0 0 16px var(--text-featured);
+    color: var(--text-featured);
+
+}
+
+#showMe {
+
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 25px;
+    background-color: var(--text-featured);
+    color: var(--text-white);
+    max-width: 300px;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 0 30px var(--text-featured);
+
+}
+
+#showMe:hover {
+
+    background-color: var(--text-featured);
+    filter: saturate(90%);
+
+}
+
+.header .welcome_pic {
+
+    float: right;
+    position: absolute;
+    left: 60%;
+    top: -5%;
+    max-width: 800px;
+    z-index: -1;
+
+}
+
+
+
+
+
 
 .cards {
 
     display: flex;
-    gap: 15px;
+    gap: 50px;
     justify-content: center;
-    float: right;
+    align-items: center;
     margin: 60px;
 
 }
@@ -210,21 +309,25 @@ main {
 
     width: 250px;
     border-radius: 10px;
-    box-shadow: 6px 6px 12px var(--text-secondary);
+    box-shadow: 0 0 12px var(--text-secondary);
 
 }
 
 .card {
 
-    background-color: var(--background-secondary);
-    color: var(--text-secondary);
+    background-color: var(--background-dark);
+    color: var(--text-white);
     padding: 20px;
     border-radius: 20px;
     box-shadow: 
-        6px 6px 12px var(--background-secondary),
-        -6px -6px 12px var(--background-secondary);
-    margin: 20px;
-    max-width: 250px;
+        6px 6px 12px var(--background-dark),
+        -6px -6px 12px var(--background-dark);
+    max-height: max-content;
+    max-width: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 
 }
 
@@ -233,6 +336,7 @@ main {
     text-align: center;
     padding: 15px;
     text-shadow: 0 0 24px var(--text-secondary);
+    font-family: 'Poppins';
 
 }
 
@@ -241,6 +345,7 @@ main {
     text-align: justify;
     margin-top: 25px;
     text-align-last: center;
+    font-family: 'Inter';
 
 }
 
@@ -249,19 +354,38 @@ main {
 
 
 
-#about {
 
-    max-width: 300px;
-    float: left;
-    margin: 60px;
-
-}
-
-
-#about .section {
+.grid {
 
     text-align: justify;
-    padding-top: 20px;
+    margin: 60px;
+    border-collapse: separate;
+    border-spacing: 15;
+    table-layout: fixed;
+
+}
+
+.grid .title th {
+
+    text-align: center;
+    padding: 40px;
+    text-transform: uppercase;
+    font-family: 'Poppins';
+
+}
+
+.grid .subtitle th {
+
+    text-align: center;
+    font-weight: bolder;
+
+}
+
+.grid .content td {
+
+    padding: 40px;
+    vertical-align: center;
+    font-weight: bold;
 
 }
 
