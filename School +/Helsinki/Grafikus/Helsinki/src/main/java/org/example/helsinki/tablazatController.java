@@ -1,9 +1,7 @@
 package org.example.helsinki;
 
 import javafx.fxml.FXML;
-import javafx.scene.control.Label;
 import java.util.Scanner;
-import java.io.IOException;
 import java.io.InputStream;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

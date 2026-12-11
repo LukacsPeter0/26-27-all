@@ -36,7 +36,7 @@
 @font-face {
 
     font-family: 'Poppins';
-    src: url('/Home/WEB/Orbit/font/poppins/Poppins-Black.ttf') format('truetype');
+    src: url('/Home/WEB/Orbit/font/poppins/Poppins-Black.ttf');
 
 }
 

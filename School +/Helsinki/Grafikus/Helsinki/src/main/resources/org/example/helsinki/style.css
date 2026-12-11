@@ -43,3 +43,12 @@
     -fx-font-family: cursive;
 
 }
+
+.tablazat {
+
+    -fx-background-color: #7f7fb6;
+    -fx-text-fill: black;
+    -fx-max-padding: 20px;
+
+
+}
