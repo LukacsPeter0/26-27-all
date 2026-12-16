@@ -1,0 +1,77 @@
+:root {
+
+    --bg: #FFFFFF;
+    --surface: #F4F4F4;
+    --surface-alt: #E9E9E9;
+
+    --text: #111111;
+    --text-secondary: #666666;
+
+    --border: #D8D8D8;
+
+    --primary: #D5001C;
+    --primary-hover: #AC0017;
+
+    --accent: #8C8C8C;
+
+}
+
+.dark {
+    
+    --bg: #0B0B0B;
+    --surface: #171717;
+    --surface-alt: #222222;
+
+    --text: #F5F5F5;
+    --text-secondary: #A3A3A3;
+
+    --border: #333333;
+
+    --primary: #E60023;
+    --primary-hover: #FF1A38;
+
+    --accent: #777777;
+
+}
+
+* {
+
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+.main-nav {
+
+    background-color: var(--accent);
+    color: var(--text);
+    font-family: cursive;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+
+    list-style: none;
+    color: var(--text);
+    text-decoration: none;
+
+}
+
+#porsche-logo {
+
+    width: 200px;
+
+}
+
+.main-nav img {
+
+    max-width: 15px;
+
+}
+
+.second-nav, .hamburger {
+
+    display: none;
+
+}
