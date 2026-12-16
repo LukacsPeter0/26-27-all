@@ -1,0 +1,81 @@
+# SQL GYAKORLÓFELADATOK
+
+## 1. Felhasználók keresése
+
+Listázd ki azoknak a felhasználóknak az ID-ját, felhasználónevét és regisztrációs dátumát, akik 2026. február 1. után regisztráltak.
+
+## 2. Keresés felhasználónév alapján
+
+Listázd ki azokat a felhasználókat, akiknek a felhasználóneve 'a' betűvel kezdődik.
+
+## 3. Legújabb regisztrálók
+
+Listázd ki az 5 legújabban regisztrált felhasználót, a nevükkel és regisztrációs dátumukkal.
+
+## 4. Felhasználók száma
+
+Kérdezd le, hány felhasználó van jelenleg az adatbázisban. Az eredmény oszlopának neve legyen `felhasznalok_szama`.
+
+## 5. Bejegyzések száma
+
+Kérdezd le, hány bejegyzés található összesen a `posts` táblában. Az eredmény oszlopának neve legyen `bejegyzesek_szama`.
+
+## 6. Felhasználók és bejegyzéseik
+
+Listázd ki az összes felhasználó felhasználónevét és a hozzájuk tartozó bejegyzések címét.
+
+## 7. Bejegyzések szerzői
+
+Listázd ki az összes bejegyzés címét és az azt létrehozó felhasználó felhasználónevét.
+
+## 8. Egy adott felhasználó bejegyzései
+
+Listázd ki azoknak a bejegyzéseknek a címét, amelyeket a 'peter01' felhasználó hozott létre.
+
+## 9. Felhasználók és regisztrációs dátumuk
+
+Listázd ki azoknak a felhasználóknak a nevét és regisztrációs dátumát, akik legalább egy bejegyzést írtak.
+
+## 10. Bejegyzések száma felhasználónként
+
+Listázd ki minden olyan felhasználó nevét és bejegyzéseinek számát, aki legalább egy bejegyzést írt.
+
+## 11. Bejegyzések adott dátum után
+
+Listázd ki azokat a bejegyzéseket, amelyeket 2026. február 1. után hoztak létre. Jelenjen meg a bejegyzés címe, dátuma és a szerző felhasználóneve.
+
+## 12. Egy felhasználó bejegyzései
+
+Listázd ki azoknak a felhasználóknak a bejegyzéseit, akiknek a felhasználóneve 'p' betűvel kezdődik. Jelenjen meg a felhasználónév és a bejegyzés címe.
+
+## 13. Bejegyzések szerző szerint rendezve
+
+Listázd ki az összes bejegyzést a szerző felhasználónevével együtt. Az eredmény legyen először felhasználónév, majd bejegyzés dátuma szerint növekvően rendezve.
+
+## 14. Több bejegyzéssel rendelkező felhasználók
+
+Listázd ki azoknak a felhasználóknak a nevét, akik legalább 2 bejegyzést írtak. Jelenjen meg a nevük és a bejegyzéseik száma.
+
+## 15. Legaktívabb felhasználó
+
+Listázd ki azt az 1 felhasználót, akinek a legtöbb bejegyzése van. Jelenjen meg a felhasználóneve és a bejegyzéseinek száma.
+
+## 16. Felhasználók és bejegyzéseik száma
+
+Listázd ki minden felhasználó nevét és a hozzájuk tartozó bejegyzések számát. Azokat is jelenítsd meg, akiknek még nincs bejegyzésük.
+
+## 17. Legutóbbi bejegyzés felhasználónként
+
+Listázd ki minden felhasználó nevét és a legutóbbi bejegyzésének dátumát. Azok a felhasználók is szerepeljenek, akik még nem írtak bejegyzést.
+
+## 18. Bejegyzések száma felhasználónként, szűréssel
+
+Listázd ki azoknak a felhasználóknak a nevét és bejegyzéseik számát, akik legalább 3 bejegyzést írtak.
+
+## 19. Újonnan regisztrált szerzők bejegyzései
+
+Listázd ki azoknak a felhasználóknak a bejegyzéseit, akik 2026. február 1. után regisztráltak. Jelenjen meg a felhasználónév, a bejegyzés címe és a regisztráció dátuma.
+
+## 20. Felhasználók bejegyzés nélkül vagy bejegyzéssel
+
+Listázd ki az összes felhasználót és a hozzájuk tartozó bejegyzések címét. Azok a felhasználók is jelenjenek meg, akiknek nincs egyetlen bejegyzésük sem.

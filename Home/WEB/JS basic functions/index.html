@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Egyszerű gyakorlóoldal a JavaScript alapjaihoz.">
+  <title>JavaScript gyakorlóoldal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="site-title" href="#kezdo">JS gyakorlóoldal</a>
+      <button id="themeButton" class="button button-secondary" type="button" aria-pressed="false">
+        Téma váltása
+      </button>
+    </div>
+  </header>
+
+  <main id="kezdo" class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Kezdő gyakorlóprojekt</p>
+      <h1 id="page-title">Tanuljunk JavaScriptet lépésről lépésre</h1>
+      <p>Az oldal elemei készen állnak. A következő lépésben JavaScripttel adunk nekik működést.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="counter-title">
+      <div>
+        <h2 id="counter-title">1. Számláló</h2>
+        <p class="muted">Később állítsuk a számot a gombokkal.</p>
+      </div>
+      <div class="counter" aria-label="Számláló">
+        <button id="decreaseButton" class="button" type="button" aria-label="Csökkentés">−</button>
+        <output id="counterValue" class="counter-value" aria-live="polite">0</output>
+        <button id="increaseButton" class="button" type="button" aria-label="Növelés">+</button>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="task-title">
+      <div>
+        <h2 id="task-title">2. Teendőlista</h2>
+        <p class="muted">Írj be egy teendőt, majd add hozzá a listához.</p>
+      </div>
+      <form id="taskForm" class="task-form">
+        <label for="taskInput">Új teendő</label>
+        <div class="input-row">
+          <input id="taskInput" name="task" type="text" placeholder="Például: gyakorlás 10 percig" autocomplete="off">
+          <button id="taskButton" class="button button-primary" type="button">Hozzáadás</button>
+        </div>
+      </form>
+      <ul id="taskList" class="task-list" aria-live="polite">
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="message-title">
+      <div>
+        <h2 id="message-title">3. Üzenetváltó</h2>
+        <p class="muted">Kattintásra jelenítsünk meg egy üzenetet.</p>
+      </div>
+      <div class="message-area">
+        <button id="messageButton" class="button button-primary" type="button">Mutass egy üzenetet</button>
+        <p id="messageOutput" class="message-output" aria-live="polite">Az üzenet itt fog megjelenni.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="notes-title">
+      <h2 id="notes-title">Mire figyelj?</h2>
+      <ul class="learning-list">
+        <li>A <code>button</code> elemeket JavaScripttel tudjuk eseményekhez kötni.</li>
+        <li>Az <code>id</code> értékek segítségével kiválaszthatjuk az elemeket.</li>
+        <li>Először mindig egyetlen funkciót készítünk el és próbálunk ki.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">JavaScript alapok · gyakorlóprojekt</div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

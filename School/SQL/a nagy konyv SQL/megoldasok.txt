@@ -1,0 +1,8 @@
+3. SELECT DISTINCT `nemzetiseg` FROM `szerzo`;
+
+4. SELECT `nev`, 2005 - szulEv FROM `szerzo` WHERE halEv IS NULL;
+
+5. SELECT szerzo.nev, konyv.helyezes AS 'legjobb' FROM szerzo INNER JOIN konyv ON szerzo.id = konyv.szerzoId WHERE szerzo.nemzetiseg = 'magyar' ORDER BY legjobb ASC;
+
+6 SELECT szerzo.nev, COUNT(konyv.szerzoId) AS konyvek FROM szerzo LEFT JOIN konyv ON szerzo.id = konyv.szerzoId GROUP BY szerzo.nev ORDER BY konyvek DESC, szerzo.nev ASC;
+

@@ -46,6 +46,7 @@
     background-color: var(--accent);
     color: var(--text);
     font-family: cursive;
+    font-size: 25px;
 
     display: flex;
     align-items: center;
@@ -58,6 +59,29 @@
 
 }
 
+#hamburger-activator {
+
+    float: left;
+    position: absolute;
+    left: 5px;
+    cursor: pointer;
+
+}
+
+.second-nav, .hamburger {
+
+    display: none;
+
+}
+
+.hamburger-activated, .second-nav-activated {
+
+    display: flex;
+    flex-direction: column;
+    background-color: var(--accent);
+
+}
+
 #porsche-logo {
 
     width: 200px;
@@ -67,11 +91,5 @@
 .main-nav img {
 
     max-width: 15px;
-
-}
-
-.second-nav, .hamburger {
-
-    display: none;
 
 }

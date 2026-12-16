@@ -1,0 +1,108 @@
+1. SELECT `ID`, `Felhasznalonév`, `Regisztrálás dátuma` 
+FROM `users` 
+WHERE `Regisztrálás dátuma` > 2026-02-01;
+
+2. SELECT `Felhasznalonév` 
+FROM `users` 
+WHERE `Felhasznalonév` LIKE 'a%';
+
+3. SELECT `Felhasznalonév`, `Regisztrálás dátuma` 
+FROM `users` 
+ORDER BY `Regisztrálás dátuma` DESC 
+LIMIT 5;
+
+4. SELECT COUNT(`ID`) AS 'felhasznalok_szama' 
+FROM `users`;
+
+5. SELECT COUNT(`ID`) AS 'bejegyzesek_szama' 
+FROM `posts`;
+
+6. SELECT users.Felhasznalonév, posts.cim 
+FROM `users` 
+LEFT JOIN `posts` 
+ON users.ID = posts.userId;
+
+7. SELECT posts.cim, users.Felhasznalonév 
+FROM `posts` 
+LEFT JOIN `users` 
+ON posts.userId = users.ID;
+
+8. SELECT users.Felhasznalonév, posts.cim 
+FROM `users` 
+INNER JOIN `posts` 
+ON users.ID = posts.userId 
+WHERE users.Felhasznalonév = 'peter01';
+
+9. SELECT users.Felhasznalonév, users.Regisztrálás_dátuma, 
+FROM `users` 
+INNER JOIN `posts` 
+ON users.ID = posts.userId;
+
+10. SELECT users.Felhasznalonév, COUNT(posts.ID) AS bejegyzesek_szama 
+FROM `users` 
+INNER JOIN `posts` 
+ON users.ID = posts.userId 
+GROUP BY users.Felhasznalonév;
+
+11. SELECT posts.cim, posts.datum, users.Felhasznalonév
+FROM `posts`
+INNER JOIN `users`
+ON posts.userId = users.ID
+WHERE posts.datum > 2026-02-01;
+
+12. SELECT users.Felhasznalonév, posts.cim
+FROM `users`
+INNER JOIN `posts`
+ON users.ID = posts.userId
+WHERE users.Felhasznalonév LIKE 'p%';
+
+13. SELECT users.Felhasznalonév, users.Regisztrálás_dátuma, posts.cim, posts.datum
+FROM `posts`
+LEFT JOIN `users`
+ON posts.userId = users.ID
+ORDER BY users.Regisztrálás_dátuma ASC, posts.datum ASC;
+
+14. SELECT users.Felhasznalonév, COUNT(posts.ID) AS 'bejegyzesek_szama'
+FROM `users`
+INNER JOIN `posts`
+ON users.ID = posts.userId
+GROUP BY users.Felhasznalonév
+HAVING bejegyzesek_szama >= 2;
+
+15. SELECT users.Felhasznalonév, COUNT(posts.ID) AS 'bejegyzesek_szama'
+FROM `users`
+INNER JOIN `posts`
+ON users.ID = posts.userId
+GROUP BY users.Felhasznalonév
+ORDER BY bejegyzesek_szama DESC
+LIMIT 1;
+
+16. SELECT users.Felhasznalonév, COUNT(posts.cim) AS 'bejegyzesek_szama'
+FROM `users`
+LEFT JOIN `posts`
+ON users.ID = posts.userId
+GROUP BY `Felhasznalonév`;
+
+17. SELECT users.Felhasznalonév, MAX(posts.datum) AS 'bejegyzesek_datuma'
+FROM `users`
+LEFT JOIN `posts`
+ON users.ID = posts.userId
+GROUP BY users.Felhasznalonév;
+
+18. SELECT users.Felhasznalonév, COUNT(posts.ID) AS 'bejegyzesek_szama'
+FROM `users`
+INNER JOIN `posts`
+ON users.ID = posts.userId
+GROUP BY users.Felhasznalonév
+HAVING bejegyzesek_szama >= 3;
+
+19. SELECT users.Felhasznalonév, users.Regisztrálás_dátuma, posts.cim
+FROM `users`
+LEFT JOIN `posts`
+ON users.ID = posts.userId
+WHERE users.Regisztrálás_dátuma > 2026-02-01;
+
+20. SELECT users.Felhasznalonév, posts.cim
+FROM `users`
+LEFT JOIN `posts`
+ON users.ID = posts.userId;
